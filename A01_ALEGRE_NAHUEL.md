@@ -56,7 +56,7 @@ console.log("Array unido con spread:", tecnologias);
 ```
 
 ## CAPTURA
-![Captura](https://github.com/NahuelING/DW2-ALEGRE-NAHUEL/blob/main/A1-ES6/captura.png?raw=true)
+![Captura](https://github.com/NahuelING/DW2-ALEGRE-NAHUEL/blob/main/a1-es6/captura.png?raw=true)
 
 ## EXPLICACIÓN (3 A 5 LÍNEAS)
 Mi código define los datos de un estudiante con `const` y usa `let` para una variable que puede cambiar.
