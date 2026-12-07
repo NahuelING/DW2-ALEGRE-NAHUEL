@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actividad 02 · Objetos, arrays y JSON</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #eef1f5;
+      color: #1c2733;
+      padding: 22px;
+      width: 1400px;
+    }
+    h1 { font-size: 22px; margin-bottom: 4px; }
+    .sub { color: #5b6b7c; font-size: 13px; margin-bottom: 16px; }
+    section {
+      background: #fff;
+      border: 1px solid #dbe2ea;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+    }
+    h2 { font-size: 15px; margin-bottom: 8px; color: #0b4f8a; }
+    .tag {
+      display: inline-block;
+      background: #0b4f8a;
+      color: #fff;
+      font-size: 11px;
+      padding: 2px 9px;
+      border-radius: 10px;
+      margin-right: 7px;
+      vertical-align: middle;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th, td { border: 1px solid #e3e9f0; padding: 4px 8px; text-align: left; }
+    th { background: #f2f6fa; font-size: 12px; }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .cards { display: flex; gap: 12px; }
+    .card {
+      flex: 1;
+      background: #f2f6fa;
+      border: 1px solid #dbe2ea;
+      border-radius: 6px;
+      padding: 10px 14px;
+    }
+    .card .label { font-size: 12px; color: #5b6b7c; }
+    .card .value { font-size: 22px; font-weight: 700; color: #0b4f8a; margin-top: 4px; }
+    code.json {
+      display: block;
+      background: #0f172a;
+      color: #7dd3fc;
+      font-family: Consolas, monospace;
+      font-size: 11px;
+      padding: 10px 12px;
+      border-radius: 6px;
+      white-space: pre-wrap;
+      word-break: break-all;
+      max-height: 96px;
+      overflow: hidden;
+    }
+    .ok { color: #15803d; font-weight: 600; font-size: 13px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>ACTIVIDAD 02 · Objetos, arrays y JSON</h1>
+  <div class="sub">Estudiante: ALEGRE NAHUEL · Curso: DW2 · carpeta a2-datos</div>
+
+  <section>
+    <h2><span class="tag">1</span>Array original — 10 objetos con 5 propiedades cada uno</h2>
+    <div id="tabla-original"></div>
+  </section>
+
+  <section>
+    <h2><span class="tag">2</span>filter → subconjunto: productos de "audio" con stock mayor a 0</h2>
+    <div id="tabla-filter"></div>
+  </section>
+
+  <section>
+    <h2><span class="tag">3</span>map → cada producto transformado con su precio final (IVA 21 %)</h2>
+    <div id="tabla-map"></div>
+  </section>
+
+  <section>
+    <h2><span class="tag">4</span>reduce → total y promedio</h2>
+    <div class="cards" id="cards-reduce"></div>
+  </section>
+
+  <section>
+    <h2><span class="tag">5</span>localStorage → JSON.stringify (guardar) y JSON.parse (leer)</h2>
+    <code class="json" id="json-guardado"></code>
+    <div class="ok" id="verificacion"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
