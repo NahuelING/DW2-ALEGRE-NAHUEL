@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 03 · DOM, eventos y formularios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1>ACTIVIDAD 03 · DOM, eventos y formularios</h1>
+    <p class="sub">Estudiante: ALEGRE NAHUEL · Curso: DW2 · carpeta a3-dom</p>
+  </header>
+
+  <!-- Buscador: filtra en tiempo real con el evento input -->
+  <section class="panel">
+    <h2><span class="tag">1</span>Buscador de productos</h2>
+    <label class="etiqueta" for="buscador">Escribí para filtrar por nombre o categoría:</label>
+    <input type="search" id="buscador" placeholder="Ej.: audio, mouse, SSD…" autocomplete="off">
+    <p class="contador" id="contador"></p>
+    <div class="tarjetas" id="contenedor-tarjetas"></div>
+    <p class="vacio" id="sin-resultados" hidden>No se encontraron productos que coincidan con la búsqueda.</p>
+  </section>
+
+  <!-- Formulario: valida campos vacíos y agrega tarjeta sin recargar -->
+  <section class="panel">
+    <h2><span class="tag">2</span>Agregar un producto nuevo</h2>
+    <form id="form-producto" novalidate>
+      <div class="campo">
+        <label for="nombre">Nombre *</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej.: Pad gráfico">
+        <span class="error" id="error-nombre" hidden>El campo "Nombre" es obligatorio.</span>
+      </div>
+
+      <div class="campo">
+        <label for="categoria">Categoría *</label>
+        <input type="text" id="categoria" name="categoria" placeholder="Ej.: accesorios">
+        <span class="error" id="error-categoria" hidden>El campo "Categoría" es obligatorio.</span>
+      </div>
+
+      <div class="campo">
+        <label for="precio">Precio *</label>
+        <input type="number" id="precio" name="precio" min="0" step="1" placeholder="Ej.: 35000">
+        <span class="error" id="error-precio" hidden>El campo "Precio" es obligatorio.</span>
+      </div>
+
+      <div class="campo">
+        <label for="stock">Stock *</label>
+        <input type="number" id="stock" name="stock" min="0" step="1" placeholder="Ej.: 10">
+        <span class="error" id="error-stock" hidden>El campo "Stock" es obligatorio.</span>
+      </div>
+
+      <button type="submit">Agregar producto</button>
+      <p class="mensaje-exito" id="mensaje-exito" hidden></p>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
